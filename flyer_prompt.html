@@ -1,17 +1,3 @@
-El enlace que me has compartido (`https://chat.openai.com/?prompt=...`) **no funcionará** tal como está por dos razones principales:
-
-1.  **Parámetro incorrecto:** ChatGPT no usa el parámetro `?prompt=` para pre-llenar el chat. Usa `?q=` (query).
-2.  **Falta de codificación URL:** Las URLs no pueden contener espacios, saltos de línea, signos de puntuación complejos o caracteres acentuados (como `á`, `ñ`, `:`, `-`) directamente en la barra de dirección. Deben estar "codificados" (por ejemplo, el espacio se convierte en `%20`).
-
-Además, dado que tu prompt es muy largo, si no se codifica correctamente, el navegador cortará el enlace o dará error.
-
-Aquí tienes el **código HTML completo y listo para usar**. He corregido el parámetro, codificado todo el texto (incluyendo acentos y saltos de línea) y he creado un botón visualmente atractivo que puedes copiar y pegar en un archivo `.html` o usar como referencia para crear el hipervínculo en Word.
-
-### Opción 1: Archivo HTML (Recomendado para probar)
-
-Copia este código, pégalo en el Bloc de Notas, guárdalo como `flyer_prompt.html` y ábrelo. Al hacer clic en el botón, abrirá ChatGPT con tu prompt perfectamente cargado.
-
-```html
 <!DOCTYPE html>
 <html lang="es">
 <head>
