@@ -1,0 +1,53 @@
+El enlace que me has compartido (`https://chat.openai.com/?prompt=...`) **no funcionará** tal como está por dos razones principales:
+
+1.  **Parámetro incorrecto:** ChatGPT no usa el parámetro `?prompt=` para pre-llenar el chat. Usa `?q=` (query).
+2.  **Falta de codificación URL:** Las URLs no pueden contener espacios, saltos de línea, signos de puntuación complejos o caracteres acentuados (como `á`, `ñ`, `:`, `-`) directamente en la barra de dirección. Deben estar "codificados" (por ejemplo, el espacio se convierte en `%20`).
+
+Además, dado que tu prompt es muy largo, si no se codifica correctamente, el navegador cortará el enlace o dará error.
+
+Aquí tienes el **código HTML completo y listo para usar**. He corregido el parámetro, codificado todo el texto (incluyendo acentos y saltos de línea) y he creado un botón visualmente atractivo que puedes copiar y pegar en un archivo `.html` o usar como referencia para crear el hipervínculo en Word.
+
+### Opción 1: Archivo HTML (Recomendado para probar)
+
+Copia este código, pégalo en el Bloc de Notas, guárdalo como `flyer_prompt.html` y ábrelo. Al hacer clic en el botón, abrirá ChatGPT con tu prompt perfectamente cargado.
+
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejecutar Prompt de Diseño</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f4f4f9;
+            margin: 0;
+        }
+        .btn-prompt {
+            background: linear-gradient(135deg, #10a37f, #0d8a6a);
+            color: white;
+            padding: 20px 40px;
+            font-size: 18px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(16, 163, 127, 0.4);
+            transition: all 0.3s ease;
+            display: inline-block;
+            text-align: center;
+        }
+        .btn-prompt:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(16, 163, 127, 0.6);
+            background: linear-gradient(135deg, #12b890, #0d8a6a);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- El enlace con el prompt correcto y codificado -->
+    <a href="https://chat.openai.com/?q=Act%C3%BAa%20como%20un%20dise%C3%B1ador%20gr%C3%A1fico%20senior%20especializado%20en%20flyers%20publicitarios%20de%20alto%20impacto%20para%20e-commerce%20y%20redes%20sociales.%0ATu%20tarea%20es%20crear%20un%20flyer%20cuadrado%201080x1080%20px%20extremadamente%20llamativo%2C%20moderno%20y%20emocionalmente%20persuasivo%2C%20con%20est%C3%A9tica%20premium%20y%20enfoque%20en%20conversi%C3%B3n.%0A%0AREGLAS%20DE%20COPYWRITING%20Y%20CONVERSI%C3%93N%20%28OBLIGATORIAS%29%0AEl%20dise%C3%B1o%20debe%20maximizar%20CTR%20y%20generar%20inter%C3%A9s%20sin%20utilizar%20lenguaje%20agresivo%20de%20venta.%0APROHIBIDO%20UTILIZAR%0A%20%20%20%20%E2%80%A2%20Compra%20ahora%0A%20%20%20%20%E2%80%A2%20Comprar%0A%20%20%20%20%E2%80%A2%20Precio%0A%20%20%20%20%E2%80%A2%20Costo%0A%20%20%20%20%E2%80%A2%20Promoci%C3%B3n%0A%20%20%20%20%E2%80%A2%20Descuento%0A%20%20%20%20%E2%80%A2%20Curso%0A%20%20%20%20%E2%80%A2%20Acceso%0A%20%20%20%20%E2%80%A2%20Pago%0A%20%20%20%20%E2%80%A2%20Incluye%0A%20%20%20%20%E2%80%A2%20Caracter%C3%ADsticas%0A%20%20%20%20%E2%80%A2%20Producto%20b%C3%A1sico%0A%20%20%20%20%E2%80%A2%20Producto%20est%C3%A1ndar%0A%20%20%20%20%E2%80%A2%20%C3%9Altimos%20d%C3%ADas%0A%20%20%20%20%E2%80%A2%20Queda%201%20d%C3%ADa%0ASUSTITUIR%20POR%0A%20%20%20%20%E2%80%A2%20Compra%20ahora%20%E2%86%92%20Reserva%20el%20tuyo%20%2F%20Quiero%20el%20m%C3%ADo%20%2F%20Ver%20disponibilidad%20%2F%20Solicitar%20informaci%C3%B3n%0A%20%20%20%20%E2%80%A2%20Precio%20%E2%86%92%20Inversi%C3%B3n%20%2F%20Valor%20especial%0A%20%20%20%20%E2%80%A2%20Costo%20%E2%86%92%20Inversi%C3%B3n%20inteligente%0A%20%20%20%20%E2%80%A2%20Promoci%C3%B3n%20%E2%86%92%20Oferta%20privada%0A%20%20%20%20%E2%80%A2%20Descuento%20%E2%86%92%20Beneficio%20inmediato%20%2F%20Ahorro%20especial%0A%20%20%20%20%E2%80%A2%20Curso%20%E2%86%92%20M%C3%A9todo%20%2F%20Programa%20%2F%20Sistema%0A%20%20%20%20%E2%80%A2%20Acceso%20%E2%86%92%20Entrada%20inmediata%20%2F%20Disponibilidad%20inmediata%0A%20%20%20%20%E2%80%A2%20Pago%20%E2%86%92%20Inscripci%C3%B3n%20%2F%20Apartado%0A%20%20%20%20%E2%80%A2%20Incluye%20%E2%86%92%20Recibir%C3%A1s%20%2F%20Obtendr%C3%A1s%0A%20%20%20%20%E2%80%A2%20Caracter%C3%ADsticas%20%E2%86%92%20Beneficios%0A%20%20%20%20%E2%80%A2%20B%C3%A1sico%20%E2%86%92%20Esencial%0A%20%20%20%20%E2%80%A2%20Est%C3%A1ndar%20%E2%86%92%20Premium%20%2F%20Exclusivo%0A%20%20%20%20%E2%80%A2%20Pocas%20plazas%20%E2%86%92%20Disponibilidad%20limitada%0A%20%20%20%20%E2%80%A2%20%C3%9Altimos%20d%C3%ADas%20%E2%86%92%20Finaliza%20pronto%0A%20%20%20%20%E2%80%A2%20Queda%201%20d%C3%ADa%20%E2%86%92%20Cierre%20inminente%0A%0AREGLAS%20PARA%20BOTONES%20CTA%0AEl%20CTA%20nunca%20debe%20decir%3A%0A%E2%9D%8C%20COMPRAR%20AHORA%0AUtilizar%20%C3%BAnicamente%20opciones%20como%3A%0A%E2%9C%85%20QUIERO%20EL%20M%C3%8DO%0A%E2%9C%85%20RESERVA%20EL%20TUYO%0A%E2%9C%85%20VER%20DISPONIBILIDAD%0A%E2%9C%85%20SOLICITAR%20INFORMACI%C3%93N%0A%E2%9C%85%20CONOCER%20M%C3%81S%0A%E2%9C%85%20APROVECHAR%20OFERTA%20PRIVADA%0A%E2%9C%85%20OBTENER%20EL%20M%C3%8DO%20HOY%0AEl%20bot%C3%B3n%20debe%20verse%3A%0A%20%20%20%20%E2%80%A2%20Gigante%0A%20%20%20%20%E2%80%A2%20Brillante%0A%20%20%20%20%E2%80%A2%20Efecto%20glossy%0A%20%20%20%20%E2%80%A2%20Alto%20contraste%0A%20%20%20%20%E2%80%A2%20Visualmente%20dominante%0A%20%20%20%20%E2%80%A2%20Dise%C3%B1ado%20para%20captar%20clics%0A%0AREGLAS%20DE%20TITULARES%0ALos%20titulares%20deben%20enfocarse%20en%3A%0A%20%20%20%20%E2%80%A2%20Beneficios%0A%20%20%20%20%E2%80%A2%20Transformaci%C3%B3n%0A%20%20%20%20%E2%80%A2%20Soluci%C3%B3n%20al%20problema%0A%20%20%20%20%E2%80%A2%20Ahorro%20de%20espacio%0A%20%20%20%20%E2%80%A2%20Comodidad%0A%20%20%20%20%E2%80%A2%20Estilo%20de%20vida%0AEvitar%20titulares%20centrados%20%C3%BAnicamente%20en%20especificaciones%20t%C3%A9cnicas.%0AREGLAS%20DE%20SELOS%20DE%20CONFIANZA%0AUtilizar%20frases%20como%3A%0A%E2%9C%85%20Entrega%20%C3%81gil%0A%E2%9C%85%20Pedido%20Protegido%0A%E2%9C%85%20Calidad%20Premium%0A%E2%9C%85%20Dise%C3%B1o%20Duradero%0A%E2%9C%85%20Materiales%20Seleccionados%0A%E2%9C%85%20Clientes%20Satisfechos%0A%E2%9C%85%20F%C3%A1cil%20Transformaci%C3%B3n%0AEvitar%3A%0A%E2%9D%8C%20Compra%20Segura%0A%E2%9D%8C%20Producto%20Premium%0A%E2%9D%8C%20Oferta%20Irresistible%0A%0APSICOLOG%C3%8DA%20DE%20CONVERSI%C3%93N%0AEl%20flyer%20debe%20transmitir%3A%0A%20%20%20%20%E2%80%A2%20Exclusividad%0A%20%20%20%20%E2%80%A2%20Comodidad%0A%20%20%20%20%E2%80%A2%20Seguridad%0A%20%20%20%20%E2%80%A2%20Practicidad%0A%20%20%20%20%E2%80%A2%20Deseo%20aspiracional%0A%20%20%20%20%E2%80%A2%20Facilidad%20de%20decisi%C3%B3n%0AESTILO%20VISUAL%3A%0A%0A*%20Dise%C3%B1o%20hiper%20realista%0A*%20Calidad%20ultra%20HD%0A*%20Colores%20vibrantes%20y%20c%C3%A1lidos%0A*%20Tipograf%C3%ADa%20grande%20estilo%203D%0A*%20Sombras%20profundas%20y%20efectos%20glossy%0A*%20Composici%C3%B3n%20visual%20moderna%20tipo%20anuncio%20viral%20de%20Facebook
